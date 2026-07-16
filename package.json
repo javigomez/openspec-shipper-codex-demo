@@ -19,5 +19,8 @@
     "@commitlint/cli": "^21.0.2",
     "@commitlint/config-conventional": "^21.0.2",
     "@fission-ai/openspec": "^1.2.0"
+  },
+  "dependencies": {
+    "openspec-shipper": "^0.1.29"
   }
 }
